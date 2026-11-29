@@ -2,7 +2,7 @@
 
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3845005191)
 
-Thanks to the artists whose models and textures are used in this mod. Credits are grouped by unit type; shared sources appear under each applicable role. Source licenses below are recorded from the original listings and bundled notices. Additional permissions are handled by the mod owner; the listed terms do not imply independent verification of upstream rights. Full notices and applicable corresponding source are included in the mod’s licenses directory.
+Thanks to the artists whose models and textures are used in this mod. Credits are grouped by unit type; shared sources appear under each applicable role. Source licenses below are recorded from the original listings and bundled notices. Additional permissions are handled by the mod owner; the listed terms do not imply independent verification of upstream rights. Full notices and applicable corresponding source are included in the mod's licenses directory.
 
 Credits cover version 0.2.2. Models ported from Hearts of Iron IV, Millennium Dawn, Millennium Dawn More Tank Models and Cold War Iron Curtain are credited to the game or mod they came from, with the original mesh path. "Used by" names the culture sets that field a model. "Not recorded" means no license terms were recorded for that source.
 
