@@ -98,7 +98,7 @@ Credits cover version 0.2.2. Models ported from Hearts of Iron IV, Millennium Da
 | [R-1 tankette (HOI4)](https://store.steampowered.com/app/394360/) | Paradox Interactive | Not recorded | Ported from the Hearts of Iron IV (Death or Dishonor DLC) mesh gfx/models/units/tanks/ROM_tank_light_r1.mesh; rigged, rescaled and converted for Victoria 3. Used by: Romanian. |
 | [Toldi (HOI4)](https://store.steampowered.com/app/394360/) | Paradox Interactive | Not recorded | Ported from the Hearts of Iron IV (Death or Dishonor DLC) mesh gfx/models/units/tanks/HUN_tank_light_toldi.mesh; rigged, rescaled and converted for Victoria 3. Used by: Hungarian. |
 | [SPz 11-2 Kurz (Cold War Iron Curtain: A World Divided)](https://steamcommunity.com/sharedfiles/filedetails/?id=1458561226) | Cold War Iron Curtain team | Not recorded | Ported from a Cold War Iron Curtain: A World Divided mesh; rigged, rescaled and converted for Victoria 3. Used by: German. |
-| Type 2 Ke-To (MMD model) | JUDDTEK | Author readme: modification permitted within personal use | Rescaled, optimized, rigged and converted for Victoria 3. PMX archive "二式軽戦車" (2016, ver 1.01); download page not recorded. Used by: Japan. |
+| Type 2 Ke-To (MMD model) | JUDDTEK | Author readme: modification permitted within personal use | Rescaled, optimized, rigged and converted for Victoria 3. MMD (PMX) model, 2016, ver 1.01; download page not recorded. Used by: Japan. |
 
 ## Main Battle Tanks
 
@@ -142,7 +142,7 @@ Credits cover version 0.2.2. Models ported from Hearts of Iron IV, Millennium Da
 | [Semovente 149/40-type SP gun (Italian heavy SP artillery) (Cold War Iron Curtain: A World Divided)](https://steamcommunity.com/sharedfiles/filedetails/?id=1458561226) | Cold War Iron Curtain team | Not recorded | Ported from the Cold War Iron Curtain: A World Divided mesh gfx/models/buildings/ITA_heavy_sp_artillery.mesh; rigged, rescaled and converted for Victoria 3. Used by: Italian. |
 | [PLZ-05 (Millennium Dawn: A Modern Day Mod)](https://steamcommunity.com/sharedfiles/filedetails/?id=2777392649) | Millennium Dawn team | Not recorded | Ported from the Millennium Dawn: A Modern Day Mod mesh gfx/models/units/tanks/CHI/CHI_SPG_PLZ_05.mesh; rigged, rescaled and converted for Victoria 3. Used by: Han. |
 | [PzH 2000 (Millennium Dawn More Tank Models)](https://steamcommunity.com/sharedfiles/filedetails/?id=3562685596) | Millennium Dawn More Tank Models author(s) | Not recorded | Ported from the Millennium Dawn More Tank Models mesh gfx/models/units/ExtraVehicles/PzH2000/GER_PzH2000.mesh; rigged, rescaled and converted for Victoria 3. Used by: German. |
-| [Type 75 155 mm self-propelled howitzer (MMD model)](https://twitter.com/objec1) | объект (Twitter: objec1) | Author readme: redistribution of modified models permitted; commercial use prohibited | Rescaled, optimized, rigged and converted for Victoria 3. PMX archive "モブ75式自走155mm榴弾砲"; postwar stand-in. Download page not recorded. Used by: Japan. |
+| [Type 75 155 mm self-propelled howitzer (MMD model)](https://twitter.com/objec1) | objec1 (Twitter) | Author readme: redistribution of modified models permitted; commercial use prohibited | Rescaled, optimized, rigged and converted for Victoria 3. MMD (PMX) model; postwar stand-in. Download page not recorded. Used by: Japan. |
 
 ## Rocket Artillery
 

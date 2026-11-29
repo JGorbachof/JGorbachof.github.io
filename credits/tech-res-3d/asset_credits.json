@@ -611,7 +611,7 @@
           "source": "",
           "license": "Author readme: modification permitted within personal use",
           "license_url": "",
-          "changes": "Rescaled, optimized, rigged and converted for Victoria 3. PMX archive \"二式軽戦車\" (2016, ver 1.01); download page not recorded. Used by: Japan."
+          "changes": "Rescaled, optimized, rigged and converted for Victoria 3. MMD (PMX) model, 2016, ver 1.01; download page not recorded. Used by: Japan."
         }
       ]
     },
@@ -889,11 +889,11 @@
         },
         {
           "model": "Type 75 155 mm self-propelled howitzer (MMD model)",
-          "creator": "объект (Twitter: objec1)",
+          "creator": "objec1 (Twitter)",
           "source": "https://twitter.com/objec1",
           "license": "Author readme: redistribution of modified models permitted; commercial use prohibited",
           "license_url": "",
-          "changes": "Rescaled, optimized, rigged and converted for Victoria 3. PMX archive \"モブ75式自走155mm榴弾砲\"; postwar stand-in. Download page not recorded. Used by: Japan."
+          "changes": "Rescaled, optimized, rigged and converted for Victoria 3. MMD (PMX) model; postwar stand-in. Download page not recorded. Used by: Japan."
         }
       ]
     },
