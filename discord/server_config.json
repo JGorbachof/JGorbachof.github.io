@@ -565,6 +565,20 @@
           ]
         }
       ]
+    },
+    {
+      "name": "BAROTRAUMA — SUPPORT & REPORTS",
+      "visibility": "public",
+      "channels": [
+        {
+          "name": "autonomous-ai-mining",
+          "type": "text",
+          "topic": "Support and reports for Autonomous AI Mining. Include game version, enabled mods, submarine, mining order behavior and steps to reproduce. Start a thread for distinct issues when practical.",
+          "writable_by": [
+            "@everyone"
+          ]
+        }
+      ]
     }
   ],
   "automod": [

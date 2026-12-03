@@ -53,6 +53,9 @@ Current layout:
 - Smart Workforce - Auto-Close Full Factories → `#smart-workforce`
 - Foreign Workers Auto Refill (140) → `#foreign-workers-auto-refill`
 
+**Barotrauma**
+- Autonomous AI Mining - Prototype → `#autonomous-ai-mining`
+
 The catalog stores this mapping through `discordSupportCategory`, `discordSupportChannel`, and `discordSupportUrl` in `data/mods.json`.
 
 Project channels handle installation questions, troubleshooting, bug reports, compatibility problems, and balance/behavior feedback. Distinct issues should use a thread when practical.

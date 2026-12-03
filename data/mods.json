@@ -625,5 +625,26 @@
     "discordSupportCategory": "MINECRAFT — SUPPORT & REPORTS",
     "discordSupportChannel": "puresuffering",
     "discordSupportUrl": "https://discord.com/channels/1572764363507503104/1575363323619184670"
+  },
+  {
+    "id": "barotrauma-autonomous-ai-mining",
+    "title": "Autonomous AI Mining - Prototype",
+    "imageUrl": "assets/barotrauma-autonomous-ai-mining.jpg",
+    "game": "Barotrauma",
+    "type": "Utility",
+    "projectGroup": "original",
+    "status": "Prototype",
+    "summary": "Adds a crew order for autonomous nearby mineral mining, with equipment acquisition, return to the submarine and a handoff to ordinary cleanup orders.",
+    "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850342363",
+    "sourceUrl": "",
+    "originalUrl": "",
+    "projectUrl": "",
+    "currentVersion": "0.2.0 | Barotrauma 1.15.34.1",
+    "lastVerified": "2026-12-03",
+    "featured": false,
+    "credits": "Cover uses Barotrauma game artwork.",
+    "discordSupportCategory": "BAROTRAUMA — SUPPORT & REPORTS",
+    "discordSupportChannel": "autonomous-ai-mining",
+    "discordSupportUrl": "https://discord.com/channels/1572764363507503104/1578191829181141073"
   }
 ]

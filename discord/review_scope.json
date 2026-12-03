@@ -115,6 +115,12 @@
       "project": "Distinct Military Weapons - Tech & Res (Beta)",
       "game": "Victoria 3",
       "category": "VICTORIA 3 — SUPPORT & REPORTS"
+    },
+    {
+      "name": "autonomous-ai-mining",
+      "project": "Autonomous AI Mining - Prototype",
+      "game": "Barotrauma",
+      "category": "BAROTRAUMA — SUPPORT & REPORTS"
     }
   ],
   "additional_channels_only_when_explicitly_requested": [
