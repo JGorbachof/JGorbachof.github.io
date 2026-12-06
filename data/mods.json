@@ -646,5 +646,22 @@
     "discordSupportCategory": "BAROTRAUMA — SUPPORT & REPORTS",
     "discordSupportChannel": "autonomous-ai-mining",
     "discordSupportUrl": "https://discord.com/channels/1572764363507503104/1578191829181141073"
+  },
+  {
+    "id": "rimpest-17",
+    "title": "RimPest: Infestation Ecology (Temporary 1.7 Port)",
+    "game": "RimWorld",
+    "type": "Maintenance fork",
+    "status": "Private testing",
+    "summary": "Temporary unofficial RimWorld 1.7 compatibility port of Alec's pest ecology mod. Fixes startup graphics errors while preserving cockroaches, nests, fly swarms and pest control mechanics. The Workshop listing is private pending release; the port will be retired when the original author releases a compatible update.",
+    "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851925568",
+    "sourceUrl": "",
+    "originalUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3738134262",
+    "projectUrl": "",
+    "currentVersion": "1.7.0.1 • RimWorld 1.7",
+    "lastVerified": "2026-12-06",
+    "featured": false,
+    "credits": "Original RimPest: Infestation Ecology by Alec. Unofficial temporary compatibility work by Gorbachof.",
+    "projectGroup": "maintenance"
   }
 ]
