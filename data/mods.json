@@ -662,5 +662,22 @@
     "featured": false,
     "credits": "Original RimPest: Infestation Ecology by Alec. Unofficial temporary compatibility work by Gorbachof.",
     "projectGroup": "maintenance"
+  },
+  {
+    "id": "despicable2-core-17",
+    "title": "[1.7] Despicable 2 - Core (Unofficial Fork)",
+    "game": "RimWorld",
+    "type": "Fork",
+    "projectGroup": "maintenance",
+    "status": "Testing",
+    "summary": "Unofficial RimWorld 1.7 update of Despicable 2 - Core, retaining its customizable face parts, facial animations and shared animation framework.",
+    "steamUrl": "",
+    "sourceUrl": "https://github.com/JGorbachof/Despicable2-Core-1.7",
+    "originalUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3684988510",
+    "projectUrl": "https://github.com/JGorbachof/Despicable2-Core-1.7/releases/tag/v1.7.0.1",
+    "currentVersion": "1.7.0.1 / RimWorld 1.7",
+    "lastVerified": "2026-12-06",
+    "featured": false,
+    "credits": "Original Despicable 2 by DCSzar, Ogam and contributors. Unofficial maintenance by Gorbachof."
   }
 ]
