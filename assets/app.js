@@ -93,7 +93,7 @@ function cardMarkup(p) {
       <div class="card-body">
         <div class="card-top">
           <span class="badge">${esc(p.type || "Project")}</span>
-          <span class="badge status">${esc(p.status || "Active")}</span>
+          ${p.status ? `<span class="badge status">${esc(p.status)}</span>` : ""}
         </div>
         <h5>${esc(p.title)}</h5>
         <p>${esc(p.summary || "")}</p>
@@ -127,7 +127,7 @@ const projectSections = [
 
 function projectGroup(project) {
   if (["original", "maintenance"].includes(project.projectGroup)) return project.projectGroup;
-  if (project.unofficialPort || project.originalUrl || ["Revived mod", "Maintenance fork", "Compatibility patch", "Compatibility edition", "Combined replacement"].includes(project.type)) return "maintenance";
+  if (project.unofficialPort || project.originalUrl || ["Fork", "Revived mod", "Maintenance fork", "Compatibility patch", "Compatibility edition", "Combined replacement", "Compatibility port"].includes(project.type)) return "maintenance";
   if (project.type === "Original project") return "original";
   return "unclassified";
 }
@@ -154,7 +154,7 @@ function projectSectionMarkup(items) {
 function pendingMinecraftMarkup() {
   const pending = state.submissions.filter(p => !state.projects.some(q => q.id === p.id));
   if (!pending.length) return "";
-  return '<section class="project-section"><div class="project-section-heading"><h4>Submitted for moderation</h4></div><p class="project-section-description">Unofficial Minecraft 26.3 NeoForge ports. Downloads are not available yet.</p><div class="project-grid">' + pending.map(p => cardMarkup({id:p.id,title:p.title + " - Unofficial Port",game:"Minecraft",type:"Compatibility port",status:"Awaiting release",summary:p.summary,originalCreator:p.originalCreator,originalUrl:p.originalUrl,unofficialPort:true,minecraftVersions:[p.minecraft],modLoaders:[p.loader],releaseStatus:p.status})).join("") + '</div></section>';
+  return '<section class="project-section"><div class="project-section-heading"><h4>Submitted for moderation</h4></div><p class="project-section-description">Unofficial Minecraft 26.3 NeoForge ports. Downloads are not available yet.</p><div class="project-grid">' + pending.map(p => cardMarkup({id:p.id,title:p.title + " - Unofficial Port",game:"Minecraft",type:"Fork",status:"Awaiting release",summary:p.summary,originalCreator:p.originalCreator,originalUrl:p.originalUrl,unofficialPort:true,minecraftVersions:[p.minecraft],modLoaders:[p.loader],releaseStatus:p.status})).join("") + '</div></section>';
 }
 function renderProjects() {
   const catalog = document.getElementById("project-grid");
