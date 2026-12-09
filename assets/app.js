@@ -1,5 +1,5 @@
 const state = { projects: [], submissions: [], filter: "All games" };
-const assetVersion = "20261125-mc-release3";
+const assetVersion = "20261209-catalog";
 
 async function loadJson(path) {
   const response = await fetch(`${path}?v=${assetVersion}`, { cache: "no-store" });
