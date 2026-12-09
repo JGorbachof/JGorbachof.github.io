@@ -121,6 +121,48 @@
       "project": "Autonomous AI Mining - Prototype",
       "game": "Barotrauma",
       "category": "BAROTRAUMA — SUPPORT & REPORTS"
+    },
+    {
+      "name": "black-market",
+      "project": "Black Market - Beta",
+      "game": "Victoria 3",
+      "category": "VICTORIA 3 â€” SUPPORT & REPORTS"
+    },
+    {
+      "name": "tech-res-dedicated-industries",
+      "project": "[1.15.2] Tech & Res - Dedicated Industries (DMW Beta)",
+      "game": "Victoria 3",
+      "category": "VICTORIA 3 â€” SUPPORT & REPORTS"
+    },
+    {
+      "name": "titanium",
+      "project": "Titanium - Unofficial Port",
+      "game": "Minecraft",
+      "category": "MINECRAFT â€” SUPPORT & REPORTS"
+    },
+    {
+      "name": "codechickenlib",
+      "project": "CodeChickenLib - Unofficial Port",
+      "game": "Minecraft",
+      "category": "MINECRAFT â€” SUPPORT & REPORTS"
+    },
+    {
+      "name": "rimpest",
+      "project": "RimPest: Infestation Ecology (Temporary 1.7 Port)",
+      "game": "RimWorld",
+      "category": "RIMWORLD â€” SUPPORT & REPORTS"
+    },
+    {
+      "name": "despicable2-core",
+      "project": "[1.7] Despicable 2 - Core (Unofficial Fork)",
+      "game": "RimWorld",
+      "category": "RIMWORLD â€” SUPPORT & REPORTS"
+    },
+    {
+      "name": "archite-immortals",
+      "project": "Archite Immortals",
+      "game": "RimWorld",
+      "category": "RIMWORLD â€” SUPPORT & REPORTS"
     }
   ],
   "additional_channels_only_when_explicitly_requested": [

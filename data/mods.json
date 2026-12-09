@@ -333,7 +333,10 @@
     "projectUrl": "",
     "currentVersion": "0.7.3.4-beta • Victoria 3 1.15.x",
     "lastVerified": "2026-12-09",
-    "featured": false
+    "featured": false,
+    "discordSupportChannel": "black-market",
+    "discordSupportCategory": "VICTORIA 3 â€” SUPPORT & REPORTS",
+    "discordSupportUrl": "https://discord.com/channels/1572764363507503104/1580330481193320509"
   },
   {
     "id": "tech-res-dedicated-industries",
@@ -349,7 +352,10 @@
     "projectUrl": "",
     "currentVersion": "0.2.0-beta • Victoria 3 1.15.x",
     "lastVerified": "2026-12-09",
-    "featured": false
+    "featured": false,
+    "discordSupportChannel": "tech-res-dedicated-industries",
+    "discordSupportCategory": "VICTORIA 3 â€” SUPPORT & REPORTS",
+    "discordSupportUrl": "https://discord.com/channels/1572764363507503104/1580330488197816320"
   },
   {
     "title": "Reichskommissariats Plus x Road to 56 Compatch",
@@ -683,7 +689,10 @@
     "developmentStatus": "Experimental alpha; see release notes for tested functionality and limitations",
     "releaseStatus": "Published",
     "publicApproved": true,
-    "githubReleaseUrl": "https://github.com/JGorbachof/titanium-26-3/releases/tag/v26.3-4.0.18-alpha.1"
+    "githubReleaseUrl": "https://github.com/JGorbachof/titanium-26-3/releases/tag/v26.3-4.0.18-alpha.1",
+    "discordSupportChannel": "titanium",
+    "discordSupportCategory": "MINECRAFT â€” SUPPORT & REPORTS",
+    "discordSupportUrl": "https://discord.com/channels/1572764363507503104/1580330499086229555"
   },
   {
     "id": "minecraft-codechickenlib",
@@ -710,7 +719,10 @@
     "developmentStatus": "Experimental alpha; see release notes for tested functionality and limitations",
     "releaseStatus": "Published",
     "publicApproved": true,
-    "githubReleaseUrl": "https://github.com/JGorbachof/codechickenlib-26-3/releases/tag/v4.6.1.1-alpha.1"
+    "githubReleaseUrl": "https://github.com/JGorbachof/codechickenlib-26-3/releases/tag/v4.6.1.1-alpha.1",
+    "discordSupportChannel": "codechickenlib",
+    "discordSupportCategory": "MINECRAFT â€” SUPPORT & REPORTS",
+    "discordSupportUrl": "https://discord.com/channels/1572764363507503104/1580330507315449997"
   },
   {
     "id": "barotrauma-autonomous-ai-mining",
@@ -747,7 +759,10 @@
     "lastVerified": "2026-12-09",
     "featured": false,
     "credits": "Original RimPest: Infestation Ecology by Alec. Unofficial temporary compatibility work by Gorbachof.",
-    "projectGroup": "maintenance"
+    "projectGroup": "maintenance",
+    "discordSupportChannel": "rimpest",
+    "discordSupportCategory": "RIMWORLD â€” SUPPORT & REPORTS",
+    "discordSupportUrl": "https://discord.com/channels/1572764363507503104/1580330513363763260"
   },
   {
     "id": "despicable2-core-17",
@@ -764,7 +779,10 @@
     "currentVersion": "1.7.0.1 / RimWorld 1.7",
     "lastVerified": "2026-12-09",
     "featured": false,
-    "credits": "Original Despicable 2 by DCSzar, Ogam and contributors. Unofficial maintenance by Gorbachof."
+    "credits": "Original Despicable 2 by DCSzar, Ogam and contributors. Unofficial maintenance by Gorbachof.",
+    "discordSupportChannel": "despicable2-core",
+    "discordSupportCategory": "RIMWORLD â€” SUPPORT & REPORTS",
+    "discordSupportUrl": "https://discord.com/channels/1572764363507503104/1580330518577287238"
   },
   {
     "id": "archite-immortals",
@@ -780,6 +798,10 @@
     "projectUrl": "",
     "currentVersion": "1.0.0 • RimWorld 1.7",
     "lastVerified": "2026-12-09",
-    "featured": false
+    "featured": false,
+    "discordSupportChannel": "archite-immortals",
+    "discordSupportCategory": "RIMWORLD â€” SUPPORT & REPORTS",
+    "discordSupportUrl": "https://discord.com/channels/1572764363507503104/1580330533613994134",
+    "imageUrl": "assets/rimworld-archite-immortals.png"
   }
 ]
