@@ -335,7 +335,7 @@
     "lastVerified": "2026-12-09",
     "featured": false,
     "discordSupportChannel": "black-market",
-    "discordSupportCategory": "VICTORIA 3 â€” SUPPORT & REPORTS",
+    "discordSupportCategory": "VICTORIA 3 — SUPPORT & REPORTS",
     "discordSupportUrl": "https://discord.com/channels/1572764363507503104/1580330481193320509"
   },
   {
@@ -354,7 +354,7 @@
     "lastVerified": "2026-12-09",
     "featured": false,
     "discordSupportChannel": "tech-res-dedicated-industries",
-    "discordSupportCategory": "VICTORIA 3 â€” SUPPORT & REPORTS",
+    "discordSupportCategory": "VICTORIA 3 — SUPPORT & REPORTS",
     "discordSupportUrl": "https://discord.com/channels/1572764363507503104/1580330488197816320"
   },
   {
@@ -691,7 +691,7 @@
     "publicApproved": true,
     "githubReleaseUrl": "https://github.com/JGorbachof/titanium-26-3/releases/tag/v26.3-4.0.18-alpha.1",
     "discordSupportChannel": "titanium",
-    "discordSupportCategory": "MINECRAFT â€” SUPPORT & REPORTS",
+    "discordSupportCategory": "MINECRAFT — SUPPORT & REPORTS",
     "discordSupportUrl": "https://discord.com/channels/1572764363507503104/1580330499086229555"
   },
   {
@@ -721,7 +721,7 @@
     "publicApproved": true,
     "githubReleaseUrl": "https://github.com/JGorbachof/codechickenlib-26-3/releases/tag/v4.6.1.1-alpha.1",
     "discordSupportChannel": "codechickenlib",
-    "discordSupportCategory": "MINECRAFT â€” SUPPORT & REPORTS",
+    "discordSupportCategory": "MINECRAFT — SUPPORT & REPORTS",
     "discordSupportUrl": "https://discord.com/channels/1572764363507503104/1580330507315449997"
   },
   {
@@ -761,7 +761,7 @@
     "credits": "Original RimPest: Infestation Ecology by Alec. Unofficial temporary compatibility work by Gorbachof.",
     "projectGroup": "maintenance",
     "discordSupportChannel": "rimpest",
-    "discordSupportCategory": "RIMWORLD â€” SUPPORT & REPORTS",
+    "discordSupportCategory": "RIMWORLD — SUPPORT & REPORTS",
     "discordSupportUrl": "https://discord.com/channels/1572764363507503104/1580330513363763260"
   },
   {
@@ -781,7 +781,7 @@
     "featured": false,
     "credits": "Original Despicable 2 by DCSzar, Ogam and contributors. Unofficial maintenance by Gorbachof.",
     "discordSupportChannel": "despicable2-core",
-    "discordSupportCategory": "RIMWORLD â€” SUPPORT & REPORTS",
+    "discordSupportCategory": "RIMWORLD — SUPPORT & REPORTS",
     "discordSupportUrl": "https://discord.com/channels/1572764363507503104/1580330518577287238"
   },
   {
@@ -800,7 +800,7 @@
     "lastVerified": "2026-12-09",
     "featured": false,
     "discordSupportChannel": "archite-immortals",
-    "discordSupportCategory": "RIMWORLD â€” SUPPORT & REPORTS",
+    "discordSupportCategory": "RIMWORLD — SUPPORT & REPORTS",
     "discordSupportUrl": "https://discord.com/channels/1572764363507503104/1580330533613994134",
     "imageUrl": "assets/rimworld-archite-immortals.png"
   }

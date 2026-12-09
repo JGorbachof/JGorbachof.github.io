@@ -276,6 +276,22 @@
           "writable_by": [
             "@everyone"
           ]
+        },
+        {
+          "name": "black-market",
+          "type": "text",
+          "topic": "Support and reports for Black Market - Beta. Include game version, mod list and steps to reproduce.",
+          "writable_by": [
+            "@everyone"
+          ]
+        },
+        {
+          "name": "tech-res-dedicated-industries",
+          "type": "text",
+          "topic": "Support and reports for [1.15.2] Tech & Res - Dedicated Industries (DMW Beta). Include game version, mod list and steps to reproduce.",
+          "writable_by": [
+            "@everyone"
+          ]
         }
       ]
     },
@@ -581,29 +597,7 @@
       ]
     },
     {
-      "name": "VICTORIA 3 â€” SUPPORT & REPORTS",
-      "visibility": "public",
-      "channels": [
-        {
-          "name": "black-market",
-          "type": "text",
-          "topic": "Support and reports for Black Market - Beta. Include game version, mod list and steps to reproduce.",
-          "writable_by": [
-            "@everyone"
-          ]
-        },
-        {
-          "name": "tech-res-dedicated-industries",
-          "type": "text",
-          "topic": "Support and reports for [1.15.2] Tech & Res - Dedicated Industries (DMW Beta). Include game version, mod list and steps to reproduce.",
-          "writable_by": [
-            "@everyone"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "MINECRAFT â€” SUPPORT & REPORTS",
+      "name": "MINECRAFT — SUPPORT & REPORTS",
       "visibility": "public",
       "channels": [
         {
@@ -625,7 +619,7 @@
       ]
     },
     {
-      "name": "RIMWORLD â€” SUPPORT & REPORTS",
+      "name": "RIMWORLD — SUPPORT & REPORTS",
       "visibility": "public",
       "channels": [
         {
