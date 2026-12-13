@@ -803,5 +803,24 @@
     "discordSupportCategory": "RIMWORLD — SUPPORT & REPORTS",
     "discordSupportUrl": "https://discord.com/channels/1572764363507503104/1580330533613994134",
     "imageUrl": "assets/rimworld-archite-immortals.png"
+  },
+  {
+    "title": "[1.7] Rimefeller & Vanilla Chemfuel Expanded – Unified Oil Industry",
+    "imageUrl": "assets/rimworld-unified-oil-industry.jpg",
+    "game": "RimWorld",
+    "type": "Compatibility patch",
+    "status": "Current",
+    "summary": "Rimefeller and Vanilla Chemfuel Expanded use shared crude oil and chemfuel networks, storage and machinery, with a combined Architect interface. Start a new colony.",
+    "steamUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855708145",
+    "sourceUrl": "",
+    "originalUrl": "",
+    "projectUrl": "",
+    "currentVersion": "0.1.0 • RimWorld 1.7",
+    "lastVerified": "2026-12-13",
+    "featured": false,
+    "credits": "Rimefeller by Dubwise; Vanilla Chemfuel Expanded by Oskar Potocki and Kikohi.",
+    "discordSupportChannel": "unified-oil-industry",
+    "discordSupportUrl": "https://discord.com/channels/1572764363507503104/1581725241653338132",
+    "discordSupportCategory": "RIMWORLD — SUPPORT & REPORTS"
   }
 ]
